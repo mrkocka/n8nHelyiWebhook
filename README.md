@@ -16,6 +16,8 @@ Both features support the n8n `/webhook-test/` and `/webhook/` paths. The plugin
 
 ## Installation
 
+[Download the plugin ZIP from mrkocka.hu](https://mrkocka.hu/download.php?slug=project-download-n8n-helyi-webhook)
+
 Requires WordPress 5.9 or later and PHP 7.4 or later. The plugin’s settings screen is in Hungarian.
 
 1. Copy the repository files into `wp-content/plugins/n8n-helyi-webhook/` so that `n8n-helyi-webhook.php` is directly inside that folder.

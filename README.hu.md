@@ -16,6 +16,8 @@ Mindkét funkció támogatja az n8n `/webhook-test/` és `/webhook/` útvonalait
 
 ## Telepítés
 
+[A bővítmény letöltése ZIP-fájlként a mrkocka.hu weboldalról](https://mrkocka.hu/download.php?slug=project-download-n8n-helyi-webhook)
+
 WordPress 5.9 vagy újabb és PHP 7.4 vagy újabb szükséges.
 
 1. Másold a repó fájljait a `wp-content/plugins/n8n-helyi-webhook/` mappába. Az `n8n-helyi-webhook.php` fájl közvetlenül ebbe a mappába kerüljön.
