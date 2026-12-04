@@ -1,5 +1,7 @@
 # n8n Local Webhook for WordPress
 
+[Magyar leírás](README.hu.md)
+
 A WordPress plugin for connecting form submissions and other outbound WordPress HTTP API requests to self-hosted n8n workflows. It supports local development with a private IPv4 endpoint and optional header authentication for a configured n8n webhook.
 
 ## How it works
